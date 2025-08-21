@@ -16,10 +16,10 @@ import { useToast } from "@/hooks/use-toast";
 import { Loader2, PartyPopper, Heart, ArrowRight, QrCode, Link as LinkIcon, Download, Flower2 } from "lucide-react";
 
 // TODO: Replace with your UPI details
-const UPI_ID = "YOUR_UPI_ID@okaxis";
-const UPI_QR_CODE_IMAGE_URL = "https://placehold.co/250x250.png";
+const UPI_ID = "abhilashn08080-2@oksbi";
+const UPI_QR_CODE_IMAGE_URL = "/qr-code.png"; // Place your QR code in the `public` folder
 const DONATION_AMOUNT = "101";
-const RECEIVER_NAME = "Ganesh Chaturthi Seva";
+const RECEIVER_NAME = "Abhilash N";
 const DONATION_NOTE = "Donation for Ganesh Chaturthi";
 
 
