@@ -13,7 +13,7 @@ import { Input } from "@/components/ui/input";
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "@/components/ui/card";
 import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from "@/components/ui/form";
 import { useToast } from "@/hooks/use-toast";
-import { Loader2, PartyPopper, Heart, ArrowRight, QrCode, Link as LinkIcon, Download, Lotus } from "lucide-react";
+import { Loader2, PartyPopper, Heart, ArrowRight, QrCode, Link as LinkIcon, Download, Flower2 } from "lucide-react";
 
 // Form Schema
 const formSchema = z.object({
@@ -104,7 +104,7 @@ function DetailsForm({ onSubmit }: { onSubmit: (data: FormData) => void }) {
       <Card className="shadow-2xl">
         <CardHeader className="text-center">
           <div className="mx-auto bg-primary/20 p-3 rounded-full w-fit mb-4">
-            <Lotus className="h-10 w-10 text-primary" />
+            <Flower2 className="h-10 w-10 text-primary" />
           </div>
           <CardTitle className="font-headline text-3xl">Ganesh Dāna</CardTitle>
           <CardDescription>Begin your offering for Ganesh Chaturthi</CardDescription>
@@ -209,9 +209,9 @@ function SuccessScreen({ blessing, onReset }: { blessing: string; onReset: () =>
           <CardDescription>A blessing for your generous heart.</CardDescription>
         </CardHeader>
         <CardContent className="text-left bg-primary/10 p-6 rounded-lg border border-primary/20 relative">
-          <Lotus className="absolute top-2 right-2 h-8 w-8 text-primary/30" />
+          <Flower2 className="absolute top-2 right-2 h-8 w-8 text-primary/30" />
           <p className="text-lg leading-relaxed whitespace-pre-wrap">{blessing || "Generating your blessing..."}</p>
-          <Lotus className="absolute bottom-2 left-2 h-8 w-8 text-primary/30" />
+          <Flower2 className="absolute bottom-2 left-2 h-8 w-8 text-primary/30" />
         </CardContent>
         <CardFooter className="flex-col gap-4 mt-6">
           <Button variant="outline" className="w-full" onClick={() => alert('PDF generation is a planned feature!')}>
