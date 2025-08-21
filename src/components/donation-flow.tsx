@@ -15,6 +15,14 @@ import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from "
 import { useToast } from "@/hooks/use-toast";
 import { Loader2, PartyPopper, Heart, ArrowRight, QrCode, Link as LinkIcon, Download, Flower2 } from "lucide-react";
 
+// TODO: Replace with your UPI details
+const UPI_ID = "YOUR_UPI_ID@okaxis";
+const UPI_QR_CODE_IMAGE_URL = "https://placehold.co/250x250.png";
+const DONATION_AMOUNT = "101";
+const RECEIVER_NAME = "Ganesh Chaturthi Seva";
+const DONATION_NOTE = "Donation for Ganesh Chaturthi";
+
+
 // Form Schema
 const formSchema = z.object({
   name: z.string().min(2, "Name must be at least 2 characters.").max(50, "Name is too long."),
@@ -150,7 +158,8 @@ function DetailsForm({ onSubmit }: { onSubmit: (data: FormData) => void }) {
 }
 
 function PaymentScreen({ onConfirm, isLoading }: { onConfirm: () => void; isLoading: boolean }) {
-  const upiLink = "upi://pay?pa=receiver@upi&pn=Ganesh%20Chaturthi%20Seva&am=101&cu=INR&tn=Donation";
+  const upiLink = `upi://pay?pa=${UPI_ID}&pn=${encodeURIComponent(RECEIVER_NAME)}&am=${DONATION_AMOUNT}&cu=INR&tn=${encodeURIComponent(DONATION_NOTE)}`;
+
   return (
     <motion.div
       key="payment"
@@ -167,7 +176,7 @@ function PaymentScreen({ onConfirm, isLoading }: { onConfirm: () => void; isLoad
         <CardContent className="flex flex-col items-center gap-6">
           <div className="p-4 bg-white rounded-lg border">
             <Image
-              src="https://placehold.co/250x250.png"
+              src={UPI_QR_CODE_IMAGE_URL}
               alt="UPI QR Code"
               width={250}
               height={250}
