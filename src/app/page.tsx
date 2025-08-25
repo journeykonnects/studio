@@ -4,7 +4,7 @@ export default function Home() {
   return (
     <main
       className="flex min-h-screen flex-col items-center justify-center bg-cover bg-center bg-no-repeat p-4 sm:p-8"
-      style={{ backgroundImage: "url('/background.png')" }}
+      style={{ backgroundImage: "url('/Ganesh.jpg')" }}
     >
       <div className="absolute inset-0 bg-background/80 backdrop-blur-sm"></div>
       <div className="z-10 w-full max-w-md">
