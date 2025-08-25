@@ -13,11 +13,11 @@ import { Input } from "@/components/ui/input";
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "@/components/ui/card";
 import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from "@/components/ui/form";
 import { useToast } from "@/hooks/use-toast";
-import { Loader2, PartyPopper, Heart, ArrowRight, QrCode, Link as LinkIcon, Download, Flower2 } from "lucide-react";
+import { Loader2, PartyPopper, Heart, ArrowRight, Link as LinkIcon, Download, Flower2 } from "lucide-react";
 
 // TODO: Replace with your UPI details
 const UPI_ID = "abhilashn08080-2@oksbi";
-const UPI_QR_CODE_IMAGE_URL = "/qr-code.jpg"; // Place your QR code in the `public` folder
+const UPI_QR_CODE_IMAGE_URL = "/qr-code.png"; // Place your QR code in the `public` folder
 const DONATION_AMOUNT = "10";
 const RECEIVER_NAME = "Abhilash N";
 const DONATION_NOTE = "Donation for Ganesh Chaturthi";
@@ -181,7 +181,6 @@ function PaymentScreen({ onConfirm, isLoading }: { onConfirm: () => void; isLoad
               width={250}
               height={250}
               className="rounded-md"
-              data-ai-hint="upi qr code"
             />
           </div>
           <a href={upiLink} target="_blank" rel="noopener noreferrer">
