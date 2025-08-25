@@ -17,7 +17,7 @@ import { Loader2, PartyPopper, Heart, ArrowRight, Link as LinkIcon, Download, Fl
 
 // TODO: Replace with your UPI details
 const UPI_ID = "abhilashn08080-2@oksbi";
-const UPI_QR_CODE_IMAGE_URL = "/qr-code.png"; // Place your QR code in the `public` folder
+const UPI_QR_CODE_IMAGE_URL = "/ganesh-qr.png"; // Place your QR code in the `public` folder
 const DONATION_AMOUNT = "10";
 const RECEIVER_NAME = "Abhilash N";
 const DONATION_NOTE = "Donation for Ganesh Chaturthi";
@@ -114,7 +114,17 @@ function DetailsForm({ onSubmit }: { onSubmit: (data: FormData) => void }) {
           <div className="mx-auto bg-primary/20 p-3 rounded-full w-fit mb-4">
             <Flower2 className="h-10 w-10 text-primary" />
           </div>
-          <CardTitle className="font-headline text-3xl">Ganesh Dāna</CardTitle>
+          <CardTitle className="font-headline text-3xl">
+            <motion.span
+              initial={{ opacity: 0, y: -20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.5, delay: 0.2 }}
+              className="inline-block"
+            >
+              Ganesh
+            </motion.span>
+            <span className="font-light"> Dāna</span>
+          </CardTitle>
           <CardDescription>Begin your offering for Ganesh Chaturthi</CardDescription>
         </CardHeader>
         <CardContent>
