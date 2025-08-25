@@ -115,17 +115,9 @@ function DetailsForm({ onSubmit }: { onSubmit: (data: FormData) => void }) {
             <Flower2 className="h-10 w-10 text-primary" />
           </div>
           <CardTitle className="font-headline text-3xl">
-            <motion.span
-              initial={{ opacity: 0, y: -20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.5, delay: 0.2 }}
-              className="inline-block"
-            >
-              Ganesh
-            </motion.span>
-            <span className="font-light"> Dāna</span>
+            ಶ್ರೀ ಸುಮುಖ ಗೆಳೆಯರ ಬಳಗ
           </CardTitle>
-          <CardDescription>Begin your offering for Ganesh Chaturthi</CardDescription>
+          <CardDescription>ನೇ ಮುಖ್ಯರಸ್ತೆ, 2ನೇ ಅಡ್ಡರಸ್ತೆ, ಎಸ್.ವಿ.ಹೆಚ್ ಜಮ್ ಹತ್ತಿರ, ಕಲ್ಯಾಣನಗರ, ಟಿ.ದಾಸರಹಳ್ಳಿ, ಬೆಂಗಳೂರು 560057.</CardDescription>
         </CardHeader>
         <CardContent>
           <Form {...form}>

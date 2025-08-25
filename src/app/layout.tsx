@@ -11,8 +11,8 @@ const alegreya = Alegreya({
 
 
 export const metadata: Metadata = {
-  title: 'Ganesh Dāna',
-  description: 'A sacred space for your offerings to Lord Ganesha.',
+  title: 'ಶ್ರೀ ಸುಮುಖ ಗೆಳೆಯರ ಬಳಗ',
+  description: 'ನೇ ಮುಖ್ಯರಸ್ತೆ, 2ನೇ ಅಡ್ಡರಸ್ತೆ, ಎಸ್.ವಿ.ಹೆಚ್ ಜಮ್ ಹತ್ತಿರ, ಕಲ್ಯಾಣನಗರ, ಟಿ.ದಾಸರಹಳ್ಳಿ, ಬೆಂಗಳೂರು 560057.',
 };
 
 export default function RootLayout({
